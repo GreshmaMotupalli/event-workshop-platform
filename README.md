@@ -108,6 +108,7 @@ cd event-workshop-platform
 
 ```bash
 cd backend
+cd src
 npm install
 ```
 
